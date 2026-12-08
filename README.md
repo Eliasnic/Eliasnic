@@ -12,3 +12,4 @@ Estudante de **Engenheiro Civil, Matemático e Educador Físico**.
 
 ## 📫 Onde me encontrar
 * **E-mail:** eliasnic@gmail.com
+* **Instagram:** [@eliass_nic](https://instagram.com)
