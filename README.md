@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá, eu sou o Elias! 👋
 
-<!--
-**Eliasnic/Eliasnic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenheiro Civil, Matemático e Educador Físico**.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias e Ferramentas
+* **Linguagens:** JavaScript, Python, Java, SQL *(ajuste para as suas)*
+* **Desenvolvimento Web:** HTML, CSS, React, Node.js
+* **Ferramentas:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Formação
+* **Química** — USP Ribeirão Preto *(em andamento)*
+
+## 📫 Onde me encontrar
+* **E-mail:** eliasnic@gmail.com
